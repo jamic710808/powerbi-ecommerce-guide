@@ -144,6 +144,13 @@ details p{color:var(--mut);padding:0 0 14px}
 footer{padding:50px 0 70px;color:var(--mut);font-size:14px}
 @media(max-width:900px){.hero,.star,.rep,.journey{grid-template-columns:1fr}.layers,.flips,.two{grid-template-columns:1fr}.guide{grid-template-columns:repeat(2,1fr)}.kpis{grid-template-columns:repeat(2,1fr)}.layer:not(:last-child)::after{display:none}.steps{flex-direction:row;overflow-x:auto}.step{flex:none}h2{font-size:27px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.vgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.vcard{padding:12px}
+.vcard video{width:100%;border-radius:12px;display:block;background:#000;aspect-ratio:16/9}
+.vcard h3{font-size:19px;margin:10px 4px 2px}
+.vcard p{font-size:14px;color:var(--mut);margin:0 4px 4px}
+@media(max-width:900px){.vgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -171,9 +178,14 @@ footer{padding:50px 0 70px;color:var(--mut);font-size:14px}
 
 <!-- VIDEO -->
 <section id="video">
- <h2><small>影片</small>2 分鐘看完整份報告</h2>
- <p class="lead">旁白＋字幕。沒時間往下捲的話，先看這支。</p>
- <div class="card" style="padding:12px"><video controls preload="metadata" poster="poster.jpg" style="width:100%;border-radius:12px;display:block;background:#000"><source src="film.mp4" type="video/mp4">你的瀏覽器不支援影片播放。</video></div>
+ <h2><small>影片</small>兩種方式，看完整份報告</h2>
+ <p class="lead">左邊是旁白＋字幕的圖解導覽（約 2 分 20 秒）；右邊是輕鬆幽默的動畫版（約 3 分鐘）。挑你喜歡的看。</p>
+ <div class="vgrid">
+  <div class="card vcard"><video controls preload="metadata" poster="poster.jpg"><source src="film.mp4" type="video/mp4">你的瀏覽器不支援影片播放。</video>
+   <h3>🎬 圖解導覽影片</h3><p>用真實報告截圖，一頁一頁走完五個問題、口徑與模型。</p></div>
+  <div class="card vcard"><video controls preload="metadata" poster="animation-poster.jpg"><source src="animation.mp4" type="video/mp4">你的瀏覽器不支援影片播放。</video>
+   <h3>☕ 動畫《阿電的咖啡，還是熱的》</h3><p>老闆阿電被訂單淹沒，小報帶他逛完報告。角色為虛構，資料為示範資料。</p></div>
+ </div>
 </section>
 
 <!-- LAYERS -->
